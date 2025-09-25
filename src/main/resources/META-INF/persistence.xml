@@ -7,9 +7,9 @@
     <properties>
       <!-- Database Connection Settings -->
       <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
-      <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/exam_library"/>
-      <property name="jakarta.persistence.jdbc.user" value="postgres"/>
-      <property name="jakarta.persistence.jdbc.password" value="root123"/>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/ziyovuddindb"/>
+      <property name="jakarta.persistence.jdbc.user" value="ziyovuddin"/>
+      <property name="jakarta.persistence.jdbc.password" value="11012005"/>
 
       <!-- Hibernate Settings -->
       <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>

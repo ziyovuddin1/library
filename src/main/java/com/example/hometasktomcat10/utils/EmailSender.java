@@ -15,11 +15,8 @@ public class EmailSender {
     }
 
     public static void sendEmail(String recipientEmail, String verificationCode) {
-        final String senderEmail = "said060308" +
-                "" +
-                "" +
-                "@gmail.com";
-        final String senderPassword = "gpdvcexqurefyomd";
+        final String senderEmail = "ziyoziyodullayev4@gmail.com";
+        final String senderPassword = "morubciyrecahsfa";
 
         Properties props = new Properties();
         props.put("mail.smtp.auth", "true");
